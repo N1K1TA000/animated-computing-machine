@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Фільмова база</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Фільмова база</h1>
+        <div class="controls">
+            <input type="text" id="searchInput" placeholder="Пошук за назвою...">
+            <select id="sortSelect">
+                <option value="default">Сортування за замовчуванням</option>
+                <option value="nameAsc">За алфавітом (А-Я)</option>
+                <option value="nameDesc">За алфавітом (Я-А)</option>
+                <option value="ratingDesc">За рейтингом (спадання)</option>
+                <option value="ratingAsc">За рейтингом (зростання)</option>
+            </select>
+        </div>
+    </header>
+    <main>
+        <div id="errorContainer" class="hidden"></div>
+        <div id="moviesContainer" class="grid"></div>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
